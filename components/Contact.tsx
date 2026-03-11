@@ -8,22 +8,22 @@ const Contact: React.FC = () => {
       <div className="max-w-4xl mx-auto px-6">
         <div className="text-center mb-12">
           <h2 className="text-3xl md:text-4xl font-bold mb-4">Contact Us</h2>
-          <p className="text-slate-400">Reach out for bookings, takeaways, or inquiries.</p>
+          <p className="text-slate-400">Reach out for orders, prices, or inquiries.</p>
         </div>
 
         <div className="grid grid-cols-1 md:grid-cols-2 gap-8 mb-12">
           {/* Call Card */}
-          <div className="bg-slate-800 p-8 rounded-2xl text-center border border-slate-700 hover:border-orange-500 transition-all">
-            <div className="bg-orange-600/10 w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-6 text-orange-500">
+          <div className="bg-slate-800 p-8 rounded-2xl text-center border border-slate-700 hover:border-green-500 transition-all">
+            <div className="bg-green-600/10 w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-6 text-green-500">
               <svg xmlns="http://www.w3.org/2000/svg" className="h-8 w-8" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                 <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z" />
               </svg>
             </div>
             <h3 className="text-xl font-bold mb-2">Call Us</h3>
-            <p className="text-slate-400 mb-6">Immediate response for bookings.</p>
+            <p className="text-slate-400 mb-6">Immediate response for orders.</p>
             <a 
               href={`tel:${PHONE_NUMBER.replace(/\s+/g, '')}`}
-              className="text-2xl font-bold text-orange-500 hover:text-orange-400 transition-colors"
+              className="text-2xl font-bold text-green-500 hover:text-green-400 transition-colors"
             >
               {PHONE_NUMBER}
             </a>
@@ -52,7 +52,7 @@ const Contact: React.FC = () => {
         {/* Business Hours */}
         <div className="bg-slate-800 p-6 rounded-2xl border border-slate-700 text-center">
           <h3 className="text-lg font-bold mb-2 flex items-center justify-center gap-2">
-            <svg xmlns="http://www.w3.org/2000/svg" className="h-5 w-5 text-orange-500" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+            <svg xmlns="http://www.w3.org/2000/svg" className="h-5 w-5 text-green-500" fill="none" viewBox="0 0 24 24" stroke="currentColor">
               <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z" />
             </svg>
             Business Hours

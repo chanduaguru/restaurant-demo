@@ -39,7 +39,7 @@ const Navbar: React.FC<NavbarProps> = ({ isScrolled }) => {
           href="#hero" 
           onClick={(e) => handleNavClick(e, 'hero')}
           className={`font-bold text-lg md:text-xl transition-colors ${
-            isScrolled || isMenuOpen ? 'text-orange-600' : 'text-white drop-shadow-lg'
+            isScrolled || isMenuOpen ? 'text-green-600' : 'text-white drop-shadow-lg'
           }`}
         >
           {RESTAURANT_NAME}
@@ -52,7 +52,7 @@ const Navbar: React.FC<NavbarProps> = ({ isScrolled }) => {
               key={item}
               href={`#${item.toLowerCase()}`}
               onClick={(e) => handleNavClick(e, item.toLowerCase())}
-              className={`font-medium transition-colors hover:text-orange-500 cursor-pointer ${
+              className={`font-medium transition-colors hover:text-green-500 cursor-pointer ${
                 isScrolled ? 'text-slate-700' : 'text-white drop-shadow-md'
               }`}
             >
@@ -64,9 +64,9 @@ const Navbar: React.FC<NavbarProps> = ({ isScrolled }) => {
         <div className="flex items-center gap-4">
           {/* Mobile CTA (Call) */}
           <a 
-            href="tel:+917659984253"
+            href="tel:+918106578340"
             className={`p-2 rounded-full transition-colors ${
-              isScrolled || isMenuOpen ? 'bg-orange-600 text-white' : 'bg-white text-orange-600'
+              isScrolled || isMenuOpen ? 'bg-green-600 text-white' : 'bg-white text-green-600'
             }`}
             aria-label="Call Us"
           >
@@ -106,7 +106,7 @@ const Navbar: React.FC<NavbarProps> = ({ isScrolled }) => {
               key={item}
               href={`#${item.toLowerCase()}`}
               onClick={(e) => handleNavClick(e, item.toLowerCase())}
-              className="text-lg font-semibold text-slate-800 hover:text-orange-600 transition-colors px-2 py-1 cursor-pointer"
+              className="text-lg font-semibold text-slate-800 hover:text-green-600 transition-colors px-2 py-1 cursor-pointer"
             >
               {item}
             </a>
